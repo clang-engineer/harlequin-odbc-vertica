@@ -7,6 +7,13 @@
 
 Extends harlequin-odbc to resolve missing catalog names and avoid unsupported SQLColumns catalog parameters.
 
+## Requirements
+
+- Python 3.10+
+- Harlequin 1.25 or newer, below 3.0
+- harlequin-odbc 0.4.0+ (installed as a dependency)
+- A compatible native Vertica ODBC driver and driver manager
+
 ## Installation
 
 Three separate components are required:
